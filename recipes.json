@@ -1,0 +1,36 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Fried Rice",
+      "description": "A classic Asian fried rice dish made with cooked rice, eggs, vegetables, and soy sauce.",
+      "servings": 4,
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 15,
+      "ingredients": [
+        { "item": "cooked white rice (day-old preferred)", "amount": "3 cups" },
+        { "item": "eggs", "amount": "2" },
+        { "item": "soy sauce", "amount": "3 tablespoons" },
+        { "item": "sesame oil", "amount": "1 teaspoon" },
+        { "item": "vegetable oil", "amount": "2 tablespoons" },
+        { "item": "garlic cloves, minced", "amount": "3" },
+        { "item": "green onions, chopped", "amount": "3" },
+        { "item": "frozen peas and carrots", "amount": "1 cup" },
+        { "item": "salt", "amount": "to taste" },
+        { "item": "white pepper", "amount": "to taste" }
+      ],
+      "instructions": [
+        "Heat 1 tablespoon of vegetable oil in a large wok or skillet over high heat.",
+        "Add the eggs and scramble until just set, then break into small pieces and set aside.",
+        "Add the remaining oil to the pan and stir-fry the garlic for 30 seconds until fragrant.",
+        "Add the frozen peas and carrots and stir-fry for 2 minutes.",
+        "Add the rice, breaking up any clumps, and stir-fry for 3–4 minutes until heated through.",
+        "Push the rice to the sides of the pan, add the eggs back in, and mix everything together.",
+        "Drizzle soy sauce and sesame oil over the rice and toss to combine.",
+        "Season with salt and white pepper to taste.",
+        "Garnish with chopped green onions and serve immediately."
+      ],
+      "tags": ["Asian", "rice", "quick", "vegetarian-adaptable"]
+    }
+  ]
+}
